@@ -1,0 +1,44 @@
+# Documentación local (no versionar)
+documentation/
+
+# --- Variables de entorno (cualquier carpeta) ---
+.env
+.env.*
+!.env*.example
+
+# --- Python (v1) ---
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+.venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg
+
+# --- Node / Next.js (frontend y similares) ---
+node_modules/
+.next/
+out/
+build/
+dist/
+.turbo/
+.vercel
+*.tsbuildinfo
+
+# --- Herramientas y SO ---
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# --- Otros ---
+*.pem
+coverage/
+.idea/

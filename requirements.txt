@@ -1,0 +1,2 @@
+# Dependencias del proyecto (definidas en v1)
+-r v1/requirements.txt
